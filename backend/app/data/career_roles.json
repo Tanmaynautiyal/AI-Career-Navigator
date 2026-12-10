@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "backend-engineer",
+    "title": "Backend Engineer",
+    "category": "Software Engineering",
+    "summary": "Design APIs, relational data models, and scalable server-side services.",
+    "required_skills": ["python", "sql", "postgresql", "fastapi", "docker", "git", "system design"],
+    "optional_skills": ["redis", "ci/cd", "testing", "aws"]
+  },
+  {
+    "slug": "ml-engineer",
+    "title": "ML Engineer",
+    "category": "Machine Learning",
+    "summary": "Train, evaluate, and deploy machine learning models into production.",
+    "required_skills": ["python", "machine learning", "pytorch", "sql", "docker", "git", "system design"],
+    "optional_skills": ["tensorflow", "data analysis", "aws", "ci/cd"]
+  },
+  {
+    "slug": "ai-engineer",
+    "title": "AI Engineer",
+    "category": "Artificial Intelligence",
+    "summary": "Build LLM-powered applications, NLP pipelines, and retrieval systems.",
+    "required_skills": ["python", "nlp", "machine learning", "fastapi", "docker", "system design"],
+    "optional_skills": ["pytorch", "postgresql", "rest api", "testing"]
+  },
+  {
+    "slug": "data-engineer",
+    "title": "Data Engineer",
+    "category": "Data & Analytics",
+    "summary": "Architect reliable ETL pipelines, data warehouses, and cloud storage.",
+    "required_skills": ["python", "sql", "postgresql", "docker", "aws", "ci/cd"],
+    "optional_skills": ["data analysis", "git", "kubernetes", "testing"]
+  },
+  {
+    "slug": "full-stack-engineer",
+    "title": "Full Stack Engineer",
+    "category": "Software Engineering",
+    "summary": "Deliver end-to-end web interfaces, APIs, and database schemas.",
+    "required_skills": ["python", "fastapi", "typescript", "react", "sql", "docker", "git"],
+    "optional_skills": ["postgresql", "rest api", "testing", "ci/cd"]
+  },
+  {
+    "slug": "cloud-devops-engineer",
+    "title": "Cloud & DevOps Engineer",
+    "category": "Infrastructure",
+    "summary": "Automate CI/CD pipelines, container orchestration, and cloud reliability.",
+    "required_skills": ["docker", "kubernetes", "aws", "ci/cd", "git", "python", "system design"],
+    "optional_skills": ["gcp", "postgresql", "testing"]
+  }
+]
